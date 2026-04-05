@@ -1,0 +1,29 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  height: 100vh;
+  background-color: #f0f0f0;
+}
+
+.wrapper {
+  height: 100%;
+  padding: 16px; /* Sayfa kenarlarıyla 16px boşluk */
+}
+
+.grid-container {
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 16px; /* Kareler arası boşluk */
+  height: 100%;
+}
+
+.grid-item {
+  background-color: #4CAF50;
+  border-radius: 8px;
+}

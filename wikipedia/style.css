@@ -1,0 +1,25 @@
+/* style.css */
+body {
+  background-color: #e7f1f4;
+  font-family: "Roboto", sans-serif;
+}
+
+h1 {
+  color: rgb(0, 0, 0);
+  text-align: center;
+  
+}
+
+p {
+  font-size: 18px;
+  color: #000000;
+   margin: 40px;      /* dış boşluk */
+   padding: 10px;
+}
+.container{
+  align-items: stretch;
+}
+ul {
+  list-style-type: none;
+  padding-left: 0; /* Noktayı kaldırınca boşluk da kaldırmak için */
+}

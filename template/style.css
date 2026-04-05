@@ -1,0 +1,165 @@
+
+
+.allContainer{
+  
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+
+  
+}
+
+
+
+.LMRcontainer{
+
+  height: 85vh;
+  width: 100vw;
+  display:flex
+  
+}
+
+.containerLeft{
+  
+      margin: 0;
+      height: 85vh;
+      width: 20vw; 
+      display: flex;
+      flex-direction: column;
+      background-color: #fbfbdf;
+      gap:2cm;
+  
+  
+  
+}
+
+.containerMiddle{
+  
+   margin: 0;
+      height: 85vh;
+      width: 60vw; 
+      display: flex;
+      justify-content: center; /* Yatay ortalama */
+      align-items: start;     /* Dikey ortalama */
+      background-color: #c7c7c7;
+      border-color: black;
+      border-width: 1cm;
+      gap:1cm
+  
+  
+  
+  
+}
+
+.containerRight{
+  
+      margin: 0;
+      height: 85vh;
+      width: 20vw; 
+    
+      background-color: #fbfbdf;
+      
+  
+  
+  
+  
+}
+.containerFoot
+{
+      margin: 0;
+      padding: 0;
+      height: 15vh;
+      width: 100vw; 
+     background-color: black;
+     color: aliceblue;
+      display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+.logoBox{
+  
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    margin-top: 10px;
+}
+
+
+.redLogo{
+  
+   width: 100px;
+  height: 100px;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  
+  
+}
+.logo{
+
+    max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 24px; 
+  
+
+}
+
+
+
+.catMenu{
+
+  display: flex;
+      flex-direction: column;
+      justify-content:center; 
+      align-items:left; 
+      gap: 2cm;    
+
+}
+
+
+.catMenu1,
+.catMenu2,
+.catMenu3,
+.catMenu4{
+   background-color: #c7c7c7;
+  width: 100px;
+  height: 50px;
+  text-align: center;
+  
+
+}
+
+.navMenu1,
+.navMenu2,
+.navMenu3,
+.navMenu4{
+  background-color: #fbfbdf;
+  width: 100px;
+  height: 50px;
+  text-align: center;
+  
+}
+
+
+.loginBox{
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+
+}
+
+.yellowBox1{
+  background-color: yellow;
+  width: 100px;
+  height: 50px;
+  text-align: center;
+}

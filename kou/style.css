@@ -1,0 +1,97 @@
+
+
+.main{
+
+     height: 100vh;
+     width: 100vw;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     
+
+    
+
+}
+
+.mainBox{
+   
+    border-color: black;
+    border: 1px solid black;
+    height: 18cm;
+    width: 12cm;
+    background-color: rgb(232, 242, 242);
+}
+
+
+.logoBox{
+
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    margin-top: 10px;
+}
+
+.idBox{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    margin-top: 2cm;
+
+}
+
+.id-box,
+.password-box{
+
+display: flex;
+  width: 150px;
+  height: 20px;
+  line-height: 40px;
+  text-align: center;
+  border-radius: 8px;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+}
+
+.login-button{
+   
+  background-color: #c2fbd7;
+  border-radius: 100px;
+  box-shadow: rgba(44, 187, 99, .2) 0 -25px 18px -14px inset,rgba(44, 187, 99, .15) 0 1px 2px,rgba(44, 187, 99, .15) 0 2px 4px,rgba(44, 187, 99, .15) 0 4px 8px,rgba(44, 187, 99, .15) 0 8px 16px,rgba(44, 187, 99, .15) 0 16px 32px;
+  color: green;
+  cursor: pointer;
+  display: inline-block;
+  font-family: CerebriSans-Regular,-apple-system,system-ui,Roboto,sans-serif;
+  padding: 7px 20px;
+  text-align: center;
+  text-decoration: none;
+  transition: all 250ms;
+  border: 0;
+  font-size: 16px;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+}
+
+.button-33:hover {
+  box-shadow: rgba(44,187,99,.35) 0 -25px 18px -14px inset,rgba(44,187,99,.25) 0 1px 2px,rgba(44,187,99,.25) 0 2px 4px,rgba(44,187,99,.25) 0 4px 8px,rgba(44,187,99,.25) 0 8px 16px,rgba(44,187,99,.25) 0 16px 32px;
+  transform: scale(1.05) rotate(-1deg);
+}
+    
+    
+
+
+.textBox{
+    margin-top: 20px;
+    
+}
+
+.mainText,
+.subText{
+    text-align: center;
+}
+
+
+

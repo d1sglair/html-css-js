@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auth · Dotwork-esque</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="shell">
+    <div class="card">
+      <!-- Sol Taraf (Form) -->
+      <section class="left">
+        <div class="brand">
+          <div class="dot">·</div>
+          <h1>Log in to your Account</h1>
+        </div>
+
+        <!-- Tablar -->
+        <div class="tabs">
+          <label class="tab">
+            <input type="radio" name="tab" id="t-signin" checked />
+            <span>Sign in</span>
+          </label>
+          <label class="tab">
+            <input type="radio" name="tab" id="t-signup" />
+            <span>Sign up</span>
+          </label>
+        </div>
+
+        <!-- İçerik -->
+        <div class="panes">
+          <!-- Sign in -->
+          <div id="signin" class="pane">
+            <div class="social">
+              <button class="button">Google</button>
+              <button class="button">Facebook</button>
+            </div>
+            <div class="sep">or continue with email</div>
+            <form class="form">
+              <div class="field">
+                <label>Email</label>
+                <input class="input" type="email" placeholder="you@example.com">
+              </div>
+              <div class="field">
+                <label>Password</label>
+                <input class="input" type="password" placeholder="••••••••">
+              </div>
+              <div class="row">
+                <label><input type="checkbox"> Remember me</label>
+                <a href="#">Forgot password?</a>
+              </div>
+              <div class="cta">
+                <button class="primary" type="submit">Log in</button>
+                <p class="text-muted">Don’t have an account? 
+                  <a href="#" onclick="document.getElementById('t-signup').checked=true">Create one</a>
+                </p>
+              </div>
+            </form>
+          </div>
+
+          <!-- Sign up -->
+          <div id="signup" class="pane">
+            <div class="social">
+              <button class="button">Google</button>
+              <button class="button">Facebook</button>
+            </div>
+            <div class="sep">or sign up with email</div>
+            <form class="form">
+              <div class="field">
+                <label>Name</label>
+                <input class="input" type="text" placeholder="Ad Soyad">
+              </div>
+              <div class="field">
+                <label>Email</label>
+                <input class="input" type="email" placeholder="you@example.com">
+              </div>
+              <div class="field">
+                <label>Password</label>
+                <input class="input" type="password" placeholder="En az 8 karakter">
+              </div>
+              <div class="cta">
+                <button class="primary" type="submit">Create account</button>
+                <p class="text-muted">Already have an account? 
+                  <a href="#" onclick="document.getElementById('t-signin').checked=true">Sign in</a>
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sağ Taraf (Tanıtım) -->
+      <aside class="right">
+        <span class="badge">Connect with every application</span>
+        <div class="hero">
+          <div class="app-card">
+            <div class="title">Team Inbox</div>
+            <div class="item"><span class="icon i-g">G</span> Google</div>
+            <div class="item"><span class="icon i-s">S</span> Slack</div>
+          </div>
+          <div class="app-card">
+            <div class="title">Workspace</div>
+            <div class="item"><span class="icon i-sl">API</span> Integrations</div>
+            <div class="item"><span class="icon i-db">DB</span> Data sync</div>
+          </div>
+          <div class="disc">Everything you need in a customizable dashboard.</div>
+        </div>
+        <div class="footer-dots">
+          <span class="active"></span><span></span><span></span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,272 @@
+/* === GENEL AYARLAR === */
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  overflow-x: hidden; /* Yatay kaymayı önle */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+}
+
+/* === ANA KONTEYNER === */
+.form-container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* === SOL TARAF (Form Alanı) === */
+.left-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 42%;
+  max-width: 520px;
+  padding: 32px 24px;
+  gap: 20px;
+  background-color: #ffffff;
+  position: relative; /* mobilde overlay için gerekli */
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.text {
+  font-family: "Gill Sans", sans-serif;
+}
+
+.h1 {
+  font-size: clamp(24px, 4.2vw, 40px);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.p {
+  font-size: clamp(14px, 2.2vw, 18px);
+  margin: 0;
+}
+
+/* === SAĞ TARAF (Görsel Alanı) === */
+.right-side {
+  flex: 1 1 auto;
+  min-height: 100%;
+  background-image: url(background.png);
+  background-size: cover;
+  background-position: center;
+}
+
+/* === FORM ELEMANLARI === */
+.field,
+.password-field {
+  width: 100%;
+  max-width: 320px;
+}
+
+.email-box,
+.password-box {
+  display: block;
+  width: 100%;
+  height: 44px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #000000;
+  border: 1px solid #cfd3d8;
+  outline: none;
+}
+
+.email-box:focus,
+.password-box:focus {
+  border-color: #5b5bd6;
+  box-shadow: 0 0 0 3px rgba(91, 91, 214, 0.12);
+}
+
+/* === ŞİFREMİ UNUTTUM === */
+.forgot-password {
+  display: block;
+  margin-top: 8px;
+  text-align: center;
+  font-size: 14px;
+  text-decoration: none;
+  color: #5b5bd6;
+  transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+  color: #3838b0;
+}
+
+/* === BUTONLAR === */
+.login-button,
+.signup-button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 320px;
+  height: 44px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 700;
+  border: 0;
+  cursor: pointer;
+  color: #ffffff;
+}
+
+.login-button {
+  background: #e7e700;
+  color: #111111;
+}
+
+.login-button:hover {
+  background-color: #d3d302;
+}
+
+.signup-button {
+  background: #3838b0;
+}
+
+.signup-button:hover {
+  background-color: #00237d;
+}
+
+/* === RESPONSIVE TASARIM === */
+
+/* Tablet ve altı */
+@media (max-width: 1024px) {
+  .form-container {
+    gap: 0;
+  }
+  .left-side {
+    flex-basis: 50%;
+    padding: 28px 20px;
+  }
+}
+
+/* === MOBİL (sadece sol taraf görünür + arkaplan eklendi) === */
+@media (max-width: 768px) {
+  /* Sağ taraf gizlenir */
+  .right-side {
+    display: none !important;
+    background: none !important;
+  }
+
+  .form-container {
+    display: block;
+    width: 100%;
+    min-height: 100dvh;
+  }
+
+  /* ✅ Mobilde arka plan eklendi */
+  .left-side {
+    width: 100% !important;
+    max-width: 520px;
+    margin: 0 auto;
+    min-height: 100dvh;
+    padding: 24px 16px 32px;
+    justify-content: flex-start;
+    align-items: stretch;
+    gap: 16px;
+
+    background-image: url("background.png");
+    background-size: cover;
+    background-position: top center;
+    background-repeat: no-repeat;
+  }
+
+  /* Hafif beyaz filtre (okunabilirlik için) */
+  .left-side::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.85);
+    z-index: 0;
+  }
+
+  /* Tüm içerikleri öne getir */
+  .left-side > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .h1 {
+    font-size: clamp(22px, 6vw, 28px);
+  }
+
+  .p {
+    font-size: 14px;
+  }
+
+  .field,
+  .password-field,
+  .email-box,
+  .password-box,
+  .login-button,
+  .signup-button {
+    width: 100%;
+    max-width: none;
+  }
+
+  .forgot-password {
+    font-size: 13px;
+    margin-top: 6px;
+  }
+}
+
+/* Çok küçük ekranlar */
+@media (max-width: 380px) {
+  .left-side {
+    padding: 16px 12px 28px;
+  }
+
+  .email-box,
+  .password-box {
+    height: 42px;
+    font-size: 15px;
+  }
+
+  .forgot-password {
+    font-size: 12px;
+    text-decoration: none;
+    
+    
+  }
+  
+}
+
+/* === Şifremi Unuttum bağlantısını şifre kutusunun sağ altına taşı === */
+.forgot-password {
+  position: relative; /* konumlandırma için referans */
+  width: 100%;
+  max-width: 320px;   /* input genişliğiyle aynı */
+  margin-top: -10px;  /* yukarıya biraz yaklaştır */
+}
+
+.forgot-password a {
+  position: absolute;
+  right: -50px;          /* kutunun sağ kenarına hizala */
+  bottom: -10px;       /* kutunun hemen altına indir */
+  font-size: 13px;
+  color: #303030;
+  text-decoration: none;      /* alt çizgi yok */
+       /* arka plan beyaz kalsın */
+  padding: 0 4px;
+  transition: color 0.2s ease;
+}
+
+.forgot-password a:hover {
+  color: #646464;      /* hover rengi */
+  text-decoration: underline;
+}

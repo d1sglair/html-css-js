@@ -1,0 +1,36 @@
+body {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  font-family: sans-serif;
+}
+#tetris-container {
+  display: inline-block;
+  background: #333;
+  padding: 24px;
+  border-radius: 8px;
+  margin-top: 30px;
+}
+canvas {
+  display: block;
+  margin: 0 auto 10px auto;
+  background: #111;
+  border: 2px solid #555;
+}
+#score {
+  margin-top: 10px;
+  font-size: 1.2em;
+}
+button {
+  margin-top: 14px;
+  padding: 6px 18px;
+  font-size: 1em;
+  border: none;
+  background: #444;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background: #666;
+}
